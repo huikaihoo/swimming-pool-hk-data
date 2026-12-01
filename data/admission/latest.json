@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796050048000,
+  "timestamp": 1796136570000,
   "data": [
     {
       "district": "Central and Western",
@@ -170,7 +170,10 @@
     {
       "district": "Yuen Long",
       "name_en": "Ping Shan Tin Shui Wai Swimming Pool",
-      "status": "Closed"
+      "status": "Open",
+      "maximumCapacity": 250,
+      "currentAdmission": 215,
+      "allowedAdmission": 35
     },
     {
       "district": "Yuen Long",

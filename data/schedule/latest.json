@@ -715,6 +715,96 @@
         "reason_tc": "游泳比賽",
         "remarks_en": "Function : Hong Kong Open Diving Championships 2026 Organization : Hong Kong China Swimming Association",
         "remarks_tc": "主辦項目 : 2026年香港公開跳水錦標賽 主辦機構 : 中國香港游泳總會"
+      },
+      {
+        "start_time": "2027-01-06T08:00:00+08:00",
+        "end_time": "2027-01-06T19:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : Tsung Tsin Christian Academy",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 基督教崇真中學"
+      },
+      {
+        "start_time": "2027-01-08T08:00:00+08:00",
+        "end_time": "2027-01-08T19:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : United Christian College (Kowloon East)",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 滙基書院（東九龍）"
+      },
+      {
+        "start_time": "2027-01-11T08:00:00+08:00",
+        "end_time": "2027-01-11T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : St. Catharine's School For Girls",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 聖傑靈女子中學"
+      },
+      {
+        "start_time": "2027-01-15T08:00:00+08:00",
+        "end_time": "2027-01-15T19:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : La Salle Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 喇沙小學"
+      },
+      {
+        "start_time": "2027-01-17T08:00:00+08:00",
+        "end_time": "2027-01-17T22:00:00+08:00",
+        "facilities_en": "Diving Pool",
+        "facilities_tc": "跳水池",
+        "reason_en": "Swimming Gala",
+        "reason_tc": "水運會",
+        "remarks_en": "Function : Diving Competition Series (Part 1) Organization : Hong Kong China Swimming Association",
+        "remarks_tc": "主辦項目 : 香港跳水計分賽（第一部分） 主辦機構 : 中國香港游泳總會"
+      },
+      {
+        "start_time": "2027-01-20T08:00:00+08:00",
+        "end_time": "2027-01-20T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : Tak Sun School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 德信學校"
+      },
+      {
+        "start_time": "2027-01-22T08:00:00+08:00",
+        "end_time": "2027-01-22T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : Maryknoll Convent School (Primary Section)",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 瑪利諾修院學校(小學部)"
+      },
+      {
+        "start_time": "2027-01-27T08:00:00+08:00",
+        "end_time": "2027-01-27T19:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : St. Joseph's Anglo-Chinese Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 聖若瑟英文小學"
+      },
+      {
+        "start_time": "2027-01-29T08:00:00+08:00",
+        "end_time": "2027-01-29T19:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : St. Francis Of Assisi's English Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 聖方濟各英文小學"
       }
     ]
   },
