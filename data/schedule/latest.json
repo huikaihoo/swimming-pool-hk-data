@@ -29,16 +29,6 @@
     ],
     "temp_closure": [
       {
-        "start_time": "2026-12-02T18:00:00+08:00",
-        "end_time": "2026-12-02T22:00:00+08:00",
-        "facilities_en": "Multi-purpose Pool",
-        "facilities_tc": "多用途池",
-        "reason_en": "Training",
-        "reason_tc": "訓練",
-        "remarks_en": "Function : SS Squard Training(6-8pm) & Water Polo Training(8-10pm) Organization : Hong Kong China Swimming Association",
-        "remarks_tc": "主辦項目 : 韻律泳訓練(晚上6-8時),水球訓練(晚上8-10時) 主辦機構 : 中國香港游泳總會"
-      },
-      {
         "start_time": "2026-12-04T07:30:00+08:00",
         "end_time": "2026-12-04T15:00:00+08:00",
         "facilities_en": "Main Pool , Multi-purpose Pool",
@@ -616,16 +606,6 @@
       }
     ],
     "temp_closure": [
-      {
-        "start_time": "2026-12-02T08:00:00+08:00",
-        "end_time": "2026-12-02T14:00:00+08:00",
-        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
-        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
-        "reason_en": "School Swimming Gala",
-        "reason_tc": "學校水運會",
-        "remarks_en": "Function : Swimming gala Organization : PLK Lam Man Chan English Primary School",
-        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 保良局林文燦英文小學"
-      },
       {
         "start_time": "2026-12-04T08:00:00+08:00",
         "end_time": "2026-12-04T19:00:00+08:00",
@@ -1640,16 +1620,6 @@
       }
     ],
     "temp_closure": [
-      {
-        "start_time": "2026-12-02T07:30:00+08:00",
-        "end_time": "2026-12-02T16:00:00+08:00",
-        "facilities_en": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
-        "facilities_tc": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
-        "reason_en": "School Swimming Gala",
-        "reason_tc": "學校水運會",
-        "remarks_en": "Function : 馬鞍山靈糧小學水運會 Organization : 馬鞍山靈糧小學",
-        "remarks_tc": "主辦項目 : Ma On Shan Ling Liang Primary School Swimming Gala 主辦機構 : Ma On Shan Ling Liang Primary School"
-      },
       {
         "start_time": "2026-12-05T07:30:00+08:00",
         "end_time": "2026-12-05T21:30:00+08:00",
