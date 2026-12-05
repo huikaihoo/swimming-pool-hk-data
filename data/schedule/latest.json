@@ -1601,16 +1601,6 @@
     ],
     "temp_closure": [
       {
-        "start_time": "2026-12-05T07:30:00+08:00",
-        "end_time": "2026-12-05T21:30:00+08:00",
-        "facilities_en": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
-        "facilities_tc": "所有室內設施 (包括主池1.2米、主池2米、觀眾看台)",
-        "reason_en": "Competition",
-        "reason_tc": "游泳比賽",
-        "remarks_en": "Function : Division 3 (Part 1) Short Course Competition Organization : Jointly presented by LCSD & HKGSA",
-        "remarks_tc": "主辦項目 : 第三組短池游泳比賽(第一節) 主辦機構 : 康樂及文化事務署及中國香港游泳總會聯合主辦"
-      },
-      {
         "start_time": "2026-12-06T07:30:00+08:00",
         "end_time": "2026-12-06T21:30:00+08:00",
         "facilities_en": "All Indoor Facilities (including Main Pool (1.2M), Main Pool (2M), Spectator stand)",
@@ -1716,18 +1706,7 @@
         "facilities_tc": ""
       }
     ],
-    "temp_closure": [
-      {
-        "start_time": "2026-12-04T19:50:00+08:00",
-        "end_time": "2026-12-05T06:30:00+08:00",
-        "facilities_en": "Training Pool",
-        "facilities_tc": "訓練池",
-        "reason_en": "Contamination of Pool Water",
-        "reason_tc": "池水受污染",
-        "remarks_en": "Object Found: vomitus",
-        "remarks_tc": "發現物體 : 嘔吐物"
-      }
-    ]
+    "temp_closure": []
   },
   {
     "name_en": "Siu Sai Wan Swimming Pool",
