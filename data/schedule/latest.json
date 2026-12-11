@@ -29,16 +29,6 @@
     ],
     "temp_closure": [
       {
-        "start_time": "2026-12-11T07:30:00+08:00",
-        "end_time": "2026-12-11T15:00:00+08:00",
-        "facilities_en": "Main Pool , Multi-purpose Pool",
-        "facilities_tc": "主池, 多用途池",
-        "reason_en": "School Swimming Gala",
-        "reason_tc": "學校水運會",
-        "remarks_en": "Organization : St. Francis' Canossian College",
-        "remarks_tc": "主辦機構 : 嘉諾撒聖方濟各書院"
-      },
-      {
         "start_time": "2026-12-13T06:30:00+08:00",
         "end_time": "2026-12-13T22:00:00+08:00",
         "facilities_en": "Main Pool , Multi-purpose Pool",
@@ -536,16 +526,6 @@
       }
     ],
     "temp_closure": [
-      {
-        "start_time": "2026-12-11T08:00:00+08:00",
-        "end_time": "2026-12-11T19:00:00+08:00",
-        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
-        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
-        "reason_en": "School Swimming Gala",
-        "reason_tc": "學校水運會",
-        "remarks_en": "Function : Swimming gala Organization : Queen Elizabeth School",
-        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 伊利沙伯中學"
-      },
       {
         "start_time": "2026-12-16T08:00:00+08:00",
         "end_time": "2026-12-16T22:00:00+08:00",
