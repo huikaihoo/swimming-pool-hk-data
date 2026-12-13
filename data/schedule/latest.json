@@ -29,16 +29,6 @@
     ],
     "temp_closure": [
       {
-        "start_time": "2026-12-13T06:30:00+08:00",
-        "end_time": "2026-12-13T22:00:00+08:00",
-        "facilities_en": "Main Pool , Multi-purpose Pool",
-        "facilities_tc": "主池, 多用途池",
-        "reason_en": "Competition",
-        "reason_tc": "游泳比賽",
-        "remarks_en": "Function : Eastern District Age Group Swimming Competition 2026-27 Organization : Leisure & Cultural Services Department",
-        "remarks_tc": "主辦項目 : 東區分齡游泳比賽 2026-27 主辦機構 : 康樂及文化事務署"
-      },
-      {
         "start_time": "2026-12-14T18:00:00+08:00",
         "end_time": "2026-12-14T22:00:00+08:00",
         "facilities_en": "Multi-purpose Pool",
@@ -984,7 +974,118 @@
         "facilities_tc": "戶外泳池"
       }
     ],
-    "temp_closure": []
+    "temp_closure": [
+      {
+        "start_time": "2027-01-16T07:30:00+08:00",
+        "end_time": "2027-01-16T18:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Swimming Gala Organization : Hong Kong China Life Saving Society",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 香港拯溺總會"
+      },
+      {
+        "start_time": "2027-01-23T07:30:00+08:00",
+        "end_time": "2027-01-23T18:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Swimming Gala Organization : Hong Kong China Life Saving Society",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 香港拯溺總會"
+      },
+      {
+        "start_time": "2027-02-26T07:30:00+08:00",
+        "end_time": "2027-02-26T19:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming Gala Organization : Po Leung Kuk Ngan Po Ling College",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 保良局顏寶鈴書院"
+      },
+      {
+        "start_time": "2027-03-23T07:30:00+08:00",
+        "end_time": "2027-03-23T16:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming Gala Organization : Kowloon Tong Government Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 九龍塘官立小學"
+      },
+      {
+        "start_time": "2027-06-11T07:30:00+08:00",
+        "end_time": "2027-06-11T18:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming Gala Organization : Australian International School Hong Kong",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 香港澳洲國際學校"
+      },
+      {
+        "start_time": "2027-06-16T07:30:00+08:00",
+        "end_time": "2027-06-16T15:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming Gala Organization : Bishop Walsh Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 華德學校"
+      },
+      {
+        "start_time": "2027-06-25T07:30:00+08:00",
+        "end_time": "2027-06-25T17:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming Gala Organization : Diocesan Girls' Junior School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 拔萃女小學"
+      },
+      {
+        "start_time": "2027-06-30T07:30:00+08:00",
+        "end_time": "2027-06-30T15:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming Gala Organization : Kowloon Tong Bishop Walsh Catholic School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 九龍塘天主教華德學校"
+      },
+      {
+        "start_time": "2027-08-21T07:30:00+08:00",
+        "end_time": "2027-08-21T22:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Swimming Gala Organization : Hong Kong China Swimming Association",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 中國香港游泳總會"
+      },
+      {
+        "start_time": "2027-09-04T07:30:00+08:00",
+        "end_time": "2027-09-04T22:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Swimming Gala Organization : Hong Kong China Swimming Association",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 中國香港游泳總會"
+      },
+      {
+        "start_time": "2027-09-18T07:30:00+08:00",
+        "end_time": "2027-09-18T22:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Swimming Gala Organization : Hong Kong China Swimming Association",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 中國香港游泳總會"
+      }
+    ]
   },
   {
     "name_en": "Kennedy Town Swimming Pool",
