@@ -29,16 +29,6 @@
     ],
     "temp_closure": [
       {
-        "start_time": "2026-12-17T07:30:00+08:00",
-        "end_time": "2026-12-17T17:00:00+08:00",
-        "facilities_en": "Main Pool , Multi-purpose Pool",
-        "facilities_tc": "主池, 多用途池",
-        "reason_en": "School Swimming Gala",
-        "reason_tc": "學校水運會",
-        "remarks_en": "Organization : Clementi Secondary School",
-        "remarks_tc": "主辦機構 : 金文泰中學"
-      },
-      {
         "start_time": "2026-12-18T07:30:00+08:00",
         "end_time": "2026-12-18T17:00:00+08:00",
         "facilities_en": "Main Pool , Multi-purpose Pool",
@@ -496,16 +486,6 @@
       }
     ],
     "temp_closure": [
-      {
-        "start_time": "2026-12-17T08:00:00+08:00",
-        "end_time": "2026-12-17T22:00:00+08:00",
-        "facilities_en": "Diving Pool",
-        "facilities_tc": "跳水池",
-        "reason_en": "Competition",
-        "reason_tc": "游泳比賽",
-        "remarks_en": "Function : Hong Kong Open Diving Championships 2026 Organization : Hong Kong China Swimming Association",
-        "remarks_tc": "主辦項目 : 2026年香港公開跳水錦標賽 主辦機構 : 中國香港游泳總會"
-      },
       {
         "start_time": "2026-12-18T08:00:00+08:00",
         "end_time": "2026-12-18T22:00:00+08:00",
