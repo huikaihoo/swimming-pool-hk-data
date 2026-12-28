@@ -29,16 +29,6 @@
     ],
     "temp_closure": [
       {
-        "start_time": "2026-12-28T20:00:00+08:00",
-        "end_time": "2026-12-28T22:00:00+08:00",
-        "facilities_en": "Multi-purpose Pool",
-        "facilities_tc": "多用途池",
-        "reason_en": "Training",
-        "reason_tc": "訓練",
-        "remarks_en": "Function : Water Polo Training(8-10pm) Organization : Hong Kong China Swimming Association",
-        "remarks_tc": "主辦項目 : 水球訓練(晚上8-10時) 主辦機構 : 中國香港游泳總會"
-      },
-      {
         "start_time": "2026-12-30T18:00:00+08:00",
         "end_time": "2026-12-30T22:00:00+08:00",
         "facilities_en": "Multi-purpose Pool",
@@ -478,18 +468,7 @@
         "facilities_tc": "室內泳池"
       }
     ],
-    "temp_closure": [
-      {
-        "start_time": "2026-12-28T07:30:00+08:00",
-        "end_time": "2026-12-28T16:00:00+08:00",
-        "facilities_en": "Main pool",
-        "facilities_tc": "主池",
-        "reason_en": "Competition",
-        "reason_tc": "游泳比賽",
-        "remarks_en": "Function : Competition Organization : Swimming Association Charity Foundation Limited",
-        "remarks_tc": "主辦項目 : 游泳比賽 主辦機構 : 香港游泳協會慈善有限公司"
-      }
-    ]
+    "temp_closure": []
   },
   {
     "name_en": "Lam Tin Swimming Pool",
@@ -1104,6 +1083,26 @@
         "reason_tc": "游泳比賽",
         "remarks_en": "Function : Swimming Gala Organization : Hong Kong China Swimming Association",
         "remarks_tc": "主辦項目 : 水運會 主辦機構 : 中國香港游泳總會"
+      },
+      {
+        "start_time": "2027-10-10T07:30:00+08:00",
+        "end_time": "2027-10-10T21:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Swimming Gala Organization : LCSD",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 康樂及文化事務署 備註 : 九龍城區分齡游泳比賽"
+      },
+      {
+        "start_time": "2027-10-10T07:30:00+08:00",
+        "end_time": "2027-10-10T21:00:00+08:00",
+        "facilities_en": "Main Pool",
+        "facilities_tc": "主池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Swimming Gala Organization : LCSD",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 康樂及文化事務署 備註 : 九龍城區分齡游泳比賽"
       }
     ]
   },
