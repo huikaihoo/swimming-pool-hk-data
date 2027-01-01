@@ -212,14 +212,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor pools",
         "facilities_tc": "戶外泳池"
       },
       {
-        "maintenance_start_date": "2026-05-11",
-        "maintenance_end_date": "2026-06-30",
+        "maintenance_start_date": "2027-05-11",
+        "maintenance_end_date": "2027-06-30",
         "facilities_en": "Indoor pools",
         "facilities_tc": "室內泳池"
       }
@@ -248,14 +248,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor Pools",
         "facilities_tc": "戶外泳池"
       },
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Indoor Secondary Pool",
         "facilities_tc": "室內副池"
       }
@@ -284,8 +284,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -314,14 +314,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Diving pool, Training pool, Teaching pools and Toddlers' pool",
         "facilities_tc": "跳水池、訓練池、習泳池、戲水池"
       },
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Main pool, Secondary pool, Diving pool",
         "facilities_tc": "主池、副池、跳水池"
       }
@@ -350,14 +350,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-02-24",
-        "maintenance_end_date": "2026-04-15",
+        "maintenance_start_date": "2027-02-24",
+        "maintenance_end_date": "2027-04-15",
         "facilities_en": "Whole complex",
         "facilities_tc": "全池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-02-23",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-02-23",
         "facilities_en": "Other pools except main pool",
         "facilities_tc": "除主池外，其他泳池"
       }
@@ -386,8 +386,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -416,8 +416,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -446,14 +446,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor pools",
         "facilities_tc": "戶外泳池"
       },
       {
-        "maintenance_start_date": "2026-01-02",
-        "maintenance_end_date": "2026-02-21",
+        "maintenance_start_date": "2027-01-02",
+        "maintenance_end_date": "2027-02-21",
         "facilities_en": "Indoor pools",
         "facilities_tc": "室內泳池"
       }
@@ -482,8 +482,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -512,8 +512,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -542,14 +542,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Indoor Pools",
         "facilities_tc": "室內泳池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor Pools",
         "facilities_tc": "戶外泳池"
       }
@@ -644,6 +644,86 @@
         "reason_tc": "學校水運會",
         "remarks_en": "Function : Swimming gala Organization : St. Francis Of Assisi's English Primary School",
         "remarks_tc": "主辦項目 : 水運會 主辦機構 : 聖方濟各英文小學"
+      },
+      {
+        "start_time": "2027-02-01T08:00:00+08:00",
+        "end_time": "2027-02-01T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : PLK Tong Nai Kan Junior Secondary College",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 保良局唐乃勤初中書院"
+      },
+      {
+        "start_time": "2027-02-03T08:00:00+08:00",
+        "end_time": "2027-02-03T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : Pui Ching Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 香港培正小學"
+      },
+      {
+        "start_time": "2027-02-17T08:00:00+08:00",
+        "end_time": "2027-02-17T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : Heep Yunn Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 協恩中學附屬小學"
+      },
+      {
+        "start_time": "2027-02-19T08:00:00+08:00",
+        "end_time": "2027-02-19T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : Yaumati Catholic Primary School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 油蔴地天主教小學"
+      },
+      {
+        "start_time": "2027-02-24T08:00:00+08:00",
+        "end_time": "2027-02-24T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : CCC Heep Woh Primary School (Cheung Sha Wan)",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 中華基督教會協和小學(長沙灣)"
+      },
+      {
+        "start_time": "2027-02-26T08:00:00+08:00",
+        "end_time": "2027-02-26T14:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : Diocesan Preparatory School",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 拔萃小學"
+      },
+      {
+        "start_time": "2027-02-26T14:00:00+08:00",
+        "end_time": "2027-02-26T19:00:00+08:00",
+        "facilities_en": "Main Pool , Diving Pool , Indoor L1 Training Pool",
+        "facilities_tc": "主池, 跳水池, 室內第一層訓練池",
+        "reason_en": "School Swimming Gala",
+        "reason_tc": "學校水運會",
+        "remarks_en": "Function : Swimming gala Organization : G.T. (Ellen Yeung) College (Primary Section)",
+        "remarks_tc": "主辦項目 : 水運會 主辦機構 : 優才(楊殷有娣)書院 (小學部)"
+      },
+      {
+        "start_time": "2027-02-28T08:00:00+08:00",
+        "end_time": "2027-02-28T22:00:00+08:00",
+        "facilities_en": "Diving Pool",
+        "facilities_tc": "跳水池",
+        "reason_en": "Competition",
+        "reason_tc": "游泳比賽",
+        "remarks_en": "Function : Diving Competition Series (Part 2) Organization : Hong Kong China Swimming Association",
+        "remarks_tc": "主辦項目 : 香港跳水計分賽（第二部分） 主辦機構 : 中國香港游泳總會"
       }
     ]
   },
@@ -705,8 +785,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -735,8 +815,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -765,8 +845,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -795,8 +875,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -825,8 +905,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -855,8 +935,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -885,14 +965,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "Indoor Pools",
         "facilities_tc": "室內泳池"
       },
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor Pools",
         "facilities_tc": "戶外泳池"
       }
@@ -921,8 +1001,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -951,14 +1031,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Indoor Main Pool",
         "facilities_tc": "室內主池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor Pools",
         "facilities_tc": "戶外泳池"
       }
@@ -1118,14 +1198,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "Indoor pools",
         "facilities_tc": "室內泳池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor pools",
         "facilities_tc": "戶外泳池"
       }
@@ -1154,14 +1234,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-05-11",
-        "maintenance_end_date": "2026-06-30",
+        "maintenance_start_date": "2027-05-11",
+        "maintenance_end_date": "2027-06-30",
         "facilities_en": "Indoor main pool and training pool",
         "facilities_tc": "室內主池、訓練池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor teaching pool and toddler's pool",
         "facilities_tc": "戶外習泳池、幼童池"
       }
@@ -1182,8 +1262,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-12-01",
-        "maintenance_end_date": "2027-01-20",
+        "maintenance_start_date": "2027-12-01",
+        "maintenance_end_date": "2028-01-20",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1212,8 +1292,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1242,8 +1322,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1272,14 +1352,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Main pool",
         "facilities_tc": "主池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Secondary pool, Training pool, Toddlers' pool",
         "facilities_tc": "副池、訓練池、戲水池"
       }
@@ -1308,20 +1388,20 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-05-22",
-        "maintenance_end_date": "2026-06-22",
+        "maintenance_start_date": "2027-05-22",
+        "maintenance_end_date": "2027-06-22",
         "facilities_en": "Main Pool"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Training pool, Teaching pools, Diving pool, Toddlers' pool, Leisure pools",
         "facilities_tc": "訓練池、習泳池、跳水池、戲水池、嬉水池"
       },
       {
         "facilities_tc": "主池",
-        "maintenance_start_date": "2026-05-04",
-        "maintenance_end_date": "2026-06-23"
+        "maintenance_start_date": "2027-05-04",
+        "maintenance_end_date": "2027-06-23"
       }
     ],
     "temp_closure": []
@@ -1348,8 +1428,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "Whole pool complex",
         "facilities_tc": "全泳館"
       }
@@ -1378,8 +1458,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1408,14 +1488,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Secondary pool, Training pool, Diving pool, Toddlers' Pool",
         "facilities_tc": "副池、訓練池、跳水池、幼童池"
       },
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Main pool",
         "facilities_tc": "主池"
       }
@@ -1444,14 +1524,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "Indoor pools (Main pool ,Jacuzzi pool)",
         "facilities_tc": "室內泳池(主池、按摩池)"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor pools (Training pool, Leisure pool)",
         "facilities_tc": "戶外泳池(訓練池、嬉水池)"
       }
@@ -1480,8 +1560,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1510,20 +1590,20 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Main pool",
         "facilities_tc": "主池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Secondary pool, Children's pool, Toddlers' Pool, Training pool, Teaching pools",
         "facilities_tc": "副池、兒童池、幼童池、訓練池、習泳池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-06-05",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-06-05",
         "facilities_en": "Diving pool",
         "facilities_tc": "跳水池"
       }
@@ -1552,8 +1632,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1582,20 +1662,20 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor training pool, teaching pool, leisure pools",
         "facilities_tc": "戶外訓練池、習泳池、嬉水池"
       },
       {
-        "maintenance_start_date": "2026-05-29",
-        "maintenance_end_date": "2026-06-29",
+        "maintenance_start_date": "2027-05-29",
+        "maintenance_end_date": "2027-06-29",
         "facilities_en": "Indoor main pool"
       },
       {
         "facilities_tc": "室內主池",
-        "maintenance_start_date": "2026-05-01",
-        "maintenance_end_date": "2026-06-30"
+        "maintenance_start_date": "2027-05-01",
+        "maintenance_end_date": "2027-06-30"
       }
     ],
     "temp_closure": [
@@ -1683,8 +1763,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-03-31",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-03-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1713,14 +1793,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "Main pool",
         "facilities_tc": "主池"
       },
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Training pool",
         "facilities_tc": "訓練池"
       }
@@ -1749,8 +1829,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1779,8 +1859,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-04-17",
-        "maintenance_end_date": "2026-06-06",
+        "maintenance_start_date": "2027-04-17",
+        "maintenance_end_date": "2027-06-06",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1809,14 +1889,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor pools (Main pool, Training pool, Teaching pool)",
         "facilities_tc": "室外泳池(主池、訓練池及習泳池)"
       },
       {
-        "maintenance_start_date": "2026-09-01",
-        "maintenance_end_date": "2026-10-21",
+        "maintenance_start_date": "2027-09-01",
+        "maintenance_end_date": "2027-10-21",
         "facilities_en": "Maintenance of indoor training pool, leisure pool and jacuzzi",
         "facilities_tc": "室內訓練池、嬉水池及按摩池維修"
       }
@@ -1845,8 +1925,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1875,8 +1955,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1905,8 +1985,8 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-09-11",
-        "maintenance_end_date": "2026-10-31",
+        "maintenance_start_date": "2027-09-11",
+        "maintenance_end_date": "2027-10-31",
         "facilities_en": "",
         "facilities_tc": ""
       }
@@ -1935,14 +2015,14 @@
     },
     "annual_closure": [
       {
-        "maintenance_start_date": "2026-11-01",
-        "maintenance_end_date": "2027-04-15",
+        "maintenance_start_date": "2027-11-01",
+        "maintenance_end_date": "2028-04-15",
         "facilities_en": "Outdoor Main Pool and Outdoor Training Pool",
         "facilities_tc": "室外主池及室外訓練池"
       },
       {
-        "maintenance_start_date": "2026-04-16",
-        "maintenance_end_date": "2026-06-05",
+        "maintenance_start_date": "2027-04-16",
+        "maintenance_end_date": "2027-06-05",
         "facilities_en": "Indoor Training Pool and Indoor Jacuzzi",
         "facilities_tc": "室內訓練池及室內按摩池"
       }
